@@ -1,2 +1,2 @@
 ;; Generated package description from sxhkdrc-mode.el  -*- no-byte-compile: t; lexical-binding:t -*-
-(define-package "sxhkdrc-mode" "1.2.0.0.20261230.22" "Major mode for sxhkdrc files (Simple X Hot Key Daemon)" '((emacs "27.1")) :commit "c52905c818e13a70c01e43901605f487ebe9946b" :authors '(("Protesilaos" . "info@protesilaos.com")) :maintainer '("Protesilaos" . "info@protesilaos.com") :url "https://github.com/protesilaos/sxhkdrc-mode")
+(define-package "sxhkdrc-mode" "1.2.0.0.20270101.23" "Major mode for sxhkdrc files (Simple X Hot Key Daemon)" '((emacs "27.1")) :commit "a4943c901f8683f1507685230f4a0c5d177eb757" :authors '(("Protesilaos" . "info@protesilaos.com")) :maintainer '("Protesilaos" . "info@protesilaos.com") :url "https://github.com/protesilaos/sxhkdrc-mode")
